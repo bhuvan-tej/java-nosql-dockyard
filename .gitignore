@@ -1,0 +1,6 @@
+.idea/
+*.iml
+.DS_Store
+.env
+mongodb/crud-app/src/main/resources/application.yml
+target/
